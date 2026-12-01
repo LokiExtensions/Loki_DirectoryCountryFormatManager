@@ -30,7 +30,9 @@ trait PostFormAction
                     ],
                 ],
             ],
-            'request' => [],
+            'request' => empty($item['country_format_id']) ? [] : [
+                'params' => ['id' => (string)$item['country_format_id']],
+            ],
         ];
 
         $payload['signature'] = $this->_objectManager->get(AjaxSignature::class)->sign([
