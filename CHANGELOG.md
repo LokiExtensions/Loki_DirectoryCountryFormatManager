@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 03 December 2026
+### Changed
+- The country format editor now requires `loki/magento2-admin-components` 1.x for form validation. Version 0.9 is no longer supported.
+
 ## [1.1.0] - 25 November 2026
 ### Added
 - Separate admin permissions for viewing, opening, saving and deleting country formats, grouped under Stores > Settings
