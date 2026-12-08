@@ -51,7 +51,7 @@
     "tests": {
         "unit": 14,
         "integration": 38,
-        "functional": 0
+        "functional": 12
     },
     "phpcs_severity": "7",
     "phpstan_level": "4"
